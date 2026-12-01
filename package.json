@@ -36,7 +36,7 @@
     "less": "^2.5.3",
     "less-loader": "^2.2.0",
     "node-libs-browser": "^1.0.0",
-    "open": "0.0.5",
+    "open": "6.0.0",
     "redux-devtools": "^3.1.1",
     "run-sequence": "^1.1.0",
     "style-loader": "^0.13.0",
